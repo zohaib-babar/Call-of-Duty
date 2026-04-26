@@ -93,7 +93,7 @@ export default function CODMobile() {
           <ul style={{ display: "flex", gap: isTablet ? 16 : 28, listStyle: "none", margin: 0, padding: 0 }}>
             {navLinks.map((link) => (
               <li key={link}>
-                <a href="#" onClick={() => setActiveNav(link)} style={{
+                <a href="/" onClick={() => setActiveNav(link)} style={{
                   fontSize: 13, fontWeight: 600, letterSpacing: 1.5,
                   textTransform: "uppercase", textDecoration: "none",
                   color: activeNav === link ? "#ff6a00" : "rgba(255,255,255,0.7)",
@@ -134,7 +134,7 @@ export default function CODMobile() {
           padding: "20px", display: "flex", flexDirection: "column", gap: 16, zIndex: 99,
         }}>
           {navLinks.map((link) => (
-            <a key={link} href="#" onClick={() => { setActiveNav(link); setMenuOpen(false); }} style={{
+            <a key={link} href="/" onClick={() => { setActiveNav(link); setMenuOpen(false); }} style={{
               fontSize: 15, fontWeight: 600, letterSpacing: 2, textTransform: "uppercase",
               textDecoration: "none", color: activeNav === link ? "#ff6a00" : "rgba(255,255,255,0.8)",
             }}>

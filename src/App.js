@@ -1,10 +1,7 @@
-
 import CODMobile from './CODMobile';
 
 function App() {
-  return (
-     <CODMobile />
-  );
+  return <CODMobile />;
 }
 
 export default App;
